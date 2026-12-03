@@ -61,6 +61,14 @@ make clean
 make mrboom LIBSDL2=1
 make install
 ```
+- Linux openSUSE family:
+```sh
+zypper install gcc gcc-c++ make SDL2-devel libmodplug-devel SDL2_mixer-devel minizip-devel
+git submodule update --init
+make clean
+make mrboom LIBSDL2=1
+make install
+```
 
 - Windows (Use the Mingw-w64 64 bits shell from [msys2](http://www.msys2.org/)):
 ```sh
